@@ -1,21 +1,44 @@
-<script src="script.js"></script>
-const links = document.querySelectorAll("nav a");
-const sections = document.querySelectorAll("section");
+// Select navigation links and sections
 
-window.addEventListener("scroll", function () {
-  let current = "";
+const navLinks = document.querySelectorAll(".navbar a");
+const sections = document.querySelectorAll("main section, body > section");
 
-  sections.forEach(function (section) {
-    const top = section.offsetTop - 150;
-    if (window.scrollY >= top) {
-      current = section.getAttribute("id");
-    }
-  });
+// Highlight active navigation link
 
-  links.forEach(function (link) {
-    link.classList.remove("active");
-    if (link.getAttribute("href") === "#" + current) {
-      link.classList.add("active");
-    }
-  });
-});
+function updateActiveLink() {
+
+    let currentSection = "";
+
+    sections.forEach((section) => {
+
+        const sectionTop = section.offsetTop - 150;
+        const sectionBottom = sectionTop + section.offsetHeight;
+
+        if (
+            window.scrollY >= sectionTop &&
+            window.scrollY < sectionBottom
+        ) {
+            currentSection = section.getAttribute("id");
+        }
+
+    });
+
+    navLinks.forEach((link) => {
+
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + currentSection) {
+            link.classList.add("active");
+        }
+
+    });
+
+}
+
+// Listen for scrolling
+
+window.addEventListener("scroll", updateActiveLink);
+
+// Run once when website loads
+
+updateActiveLink();
