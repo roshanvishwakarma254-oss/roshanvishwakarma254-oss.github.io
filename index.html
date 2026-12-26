@@ -46,6 +46,8 @@
 
                 <h2>Aspiring Cybersecurity Professional</h2>
 
+                <p class="domain">Domain: Cybersecurity &amp; Networking</p>
+
                 <p class="hero-description">
                     Computer Science Student passionate about
                     Networking, Cybersecurity and Technology.
@@ -58,17 +60,18 @@
                         View Projects
                     </a>
 
-                    <a href="https://www.linkedin.com/in/roshan-vishwakarma-681b08348/"
-   target="_blank"
-   rel="noopener noreferrer">
-    LinkedIn Profile
-</a>
-
                     <a href="https://github.com/roshanvishwakarma254-oss"
                        target="_blank"
                        rel="noopener noreferrer"
                        class="btn secondary-btn">
                         GitHub Profile
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/roshan-vishwakarma-681b08348/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn secondary-btn">
+                        LinkedIn Profile
                     </a>
                 </div>
 
@@ -96,7 +99,7 @@
                         <p>Cybersecurity</p>
 
                         <p><span class="green">root@roshan</span>:~$ status</p>
-                        <p class="green">Learning & Building...</p>
+                        <p class="green">Learning &amp; Building...</p>
                         <span class="cursor">_</span>
                     </div>
                 </div>
@@ -136,37 +139,54 @@
         <div class="container">
 
             <p class="section-label">WHAT I KNOW</p>
-            <h2 class="section-title">My <span>Skills</span></h2>
+            <h2 class="section-title">Skills &amp; <span>Technologies</span></h2>
 
-            <div class="skills-grid">
+            <div class="skill-groups">
 
-                <div class="skill-card">
+                <div class="skill-group">
                     <h3>Networking</h3>
-                    <p>Computer Networking Fundamentals OSI & TCP/IP Models ,IPv4 Subnetting (CIDR),DNS / DHCP / ARP / SSH,Packet Analysis (Wireshark)</p>
+                    <ul class="tag-list">
+                        <li>IP Addressing (IPv4, IPv6)</li>
+                        <li>TCP and UDP</li>
+                        <li>DNS</li>
+                        <li>DHCP</li>
+                        <li>Firewalls</li>
+                    </ul>
                 </div>
 
-                <div class="skill-card">
-                    <h3>Programming</h3>
-                    <p>
-                        Python,JavaScript,Linux ,Cisco Packet Tracer,Git & GitHub,VS Code
-                    </p>
+                <div class="skill-group">
+                    <h3>Languages &amp; Tools</h3>
+                    <ul class="tag-list">
+                        <li>Python</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>Flask</li>
+                        <li>SQLite</li>
+                        <li>Git &amp; GitHub</li>
+                        <li>VS Code</li>
+                    </ul>
                 </div>
 
-                <div class="skill-card">
-                    <h3>Web Technologies</h3>
-                    <p>HTML, CSS, Flask</p>
+                <div class="skill-group">
+                    <h3>Currently Learning</h3>
+                    <ul class="tag-list learning">
+                        <li>Networking</li>
+                        <li>Cybersecurity Fundamentals</li>
+                    </ul>
                 </div>
 
-                <div class="skill-card">
-                    <h3>Database & Tools</h3>
-                    <p>SQLite, VS Code</p>
+                <div class="skill-group">
+                    <h3>Soft Skills</h3>
+                    <ul class="tag-list">
+                        <li>Quick Learning</li>
+                        <li>Teamwork</li>
+                        <li>Communication</li>
+                        <li>Problem-Solving</li>
+                        <li>Adaptability</li>
+                    </ul>
                 </div>
 
-            </div>
-
-            <div class="learning-card">
-                <h3>Currently Learning</h3>
-                <p>Networking and Cybersecurity Fundamentals</p>
             </div>
 
         </div>
@@ -181,40 +201,62 @@
             <h2 class="section-title">Featured <span>Projects</span></h2>
 
             <div class="project-card">
-    <div class="project-icon">01</div>
+                <div class="project-icon">01</div>
 
-    <div>
-        <h3>IP Address Finder &amp; Security Platform</h3>
+                <div>
+                    <h3>IP Address Finder &amp; Security Platform</h3>
 
-        <p>
-            A web app that shows device and IP information on a
-            network and protects access to its dashboard.
-        </p>
+                    <p>
+                        A web app that shows device and IP information on a
+                        network and protects access to its dashboard.
+                    </p>
 
-        <ul>
-            <li>Login authentication with session-based access</li>
-            <li>Failed-login tracking and temporary account lockout</li>
-            <li>Security alerts and device approval</li>
-            <li>PDF security report export</li>
-        </ul>
+                    <ul>
+                        <li>Login authentication with session-based access</li>
+                        <li>Failed-login tracking and temporary account lockout</li>
+                        <li>Security alerts and device approval</li>
+                        <li>PDF security report export</li>
+                    </ul>
 
-        <p class="project-tech">
-            Python · Flask · SQLite · HTML · CSS · JavaScript
-        </p>
+                    <p class="project-tech">
+                        Python · Flask · SQLite · HTML · CSS · JavaScript
+                    </p>
 
-        <a href="https://github.com/roshanvishwakarma254-oss/IP-Address-Finder"
-   target="_blank"
-   rel="noopener noreferrer">
-    View Project on GitHub →
-</a>
-    </div>
-</div>
-                    <a href="https://github.com/roshanvishwakarma254-oss"
+                    <a href="https://github.com/roshanvishwakarma254-oss/IP-Address-Finder"
                        target="_blank"
                        rel="noopener noreferrer">
-                        Explore GitHub →
+                        View Project on GitHub →
                     </a>
                 </div>
+            </div>
+
+            <div class="experience-card walkthrough">
+                <h3>Project Walkthrough</h3>
+                <ol>
+                    <li><strong>Login:</strong> Users sign in, and Flask keeps them signed in with a session.</li>
+                    <li><strong>Brute-force protection:</strong> Failed logins are recorded in the SQLite database. After too many attempts, the account is locked for a short time.</li>
+                    <li><strong>Device discovery:</strong> A scanning component finds devices on the network and collects their IP and device details.</li>
+                    <li><strong>Dashboard:</strong> A web dashboard built with HTML, CSS, and JavaScript shows the devices and their information.</li>
+                    <li><strong>Alerts and approval:</strong> The platform raises security alerts, and devices can be approved.</li>
+                    <li><strong>Reports:</strong> A security report can be exported as a PDF.</li>
+                    <li><strong>Network access:</strong> The app runs on the host computer, and other devices on the same network open it using the host's IP address.</li>
+                </ol>
+            </div>
+
+            <div class="experience-card walkthrough">
+                <h3>What I Learned</h3>
+                <ul class="tag-list">
+                    <li>Flask routing and backend logic</li>
+                    <li>SQLite database design</li>
+                    <li>Session-based authentication</li>
+                    <li>Brute-force protection and lockout</li>
+                    <li>IP addressing and network scanning basics</li>
+                    <li>HTML, CSS, JavaScript dashboard</li>
+                    <li>PDF report generation</li>
+                    <li>Git and GitHub</li>
+                    <li>Debugging and testing</li>
+                    <li>Project documentation and UML diagrams</li>
+                </ul>
             </div>
 
         </div>
@@ -244,8 +286,7 @@
                 <h3>School 2 Success</h3>
 
                 <ul>
-                    <li>Helped organise a career guidance seminar for students.</li>
-                    <li>Planned an organic Instagram campaign to promote enrollment.</li>
+                    <li>Team Leader at School 2 Success, a student career guidance platform.</li>
                 </ul>
 
             </div>
@@ -287,10 +328,12 @@
 
             <div class="contact-card">
 
-              
-
                 <a href="mailto:roshanvishwakarma254@gmail.com">
                     roshanvishwakarma254@gmail.com
+                </a>
+
+                <a href="tel:+917039230291">
+                    Phone: +91 70392 30291
                 </a>
 
                 <a href="https://github.com/roshanvishwakarma254-oss"
@@ -299,19 +342,26 @@
                     GitHub Profile
                 </a>
 
-              <a href="Roshan_Vishwakarma_Resume.pdf"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="btn secondary-btn">
-    View Resume
-</a>
+                <a href="https://www.linkedin.com/in/roshan-vishwakarma-681b08348/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn Profile
+                </a>
 
-<a href="Roshan_Vishwakarma_Resume.pdf"
-   download="Roshan_Vishwakarma_Resume.pdf"
-   class="btn secondary-btn">
-    Download Resume
-</a>
                 <p>Mumbai, India</p>
+
+                <a href="Roshan_Vishwakarma_Resume.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn secondary-btn">
+                    View Resume
+                </a>
+
+                <a href="Roshan_Vishwakarma_Resume.pdf"
+                   download="Roshan_Vishwakarma_Resume.pdf"
+                   class="btn secondary-btn">
+                    Download Resume
+                </a>
 
                 <a href="mailto:roshanvishwakarma254@gmail.com"
                    class="btn primary-btn">
@@ -328,7 +378,7 @@
     <footer class="footer">
         <div class="container">
             <p>© 2026 Roshan Kailash Vishwakarma. All Rights Reserved.</p>
-            <p>Designed with passion for Technology & Cybersecurity.</p>
+            <p>Designed with passion for Technology &amp; Cybersecurity.</p>
         </div>
     </footer>
 

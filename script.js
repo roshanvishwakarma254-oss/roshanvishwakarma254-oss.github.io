@@ -42,3 +42,22 @@ window.addEventListener("scroll", updateActiveLink);
 // Run once when website loads
 
 updateActiveLink();
+
+
+// Cursor glow that follows the mouse on cards
+
+const glowCards = document.querySelectorAll(
+    ".skill-group, .experience-card, .project-card, .about-card, .education-card, .contact-card"
+);
+
+glowCards.forEach((card) => {
+
+    card.classList.add("glow");
+
+    card.addEventListener("mousemove", (event) => {
+        const box = card.getBoundingClientRect();
+        card.style.setProperty("--mx", (event.clientX - box.left) + "px");
+        card.style.setProperty("--my", (event.clientY - box.top) + "px");
+    });
+
+});
